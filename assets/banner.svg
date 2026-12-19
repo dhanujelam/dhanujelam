@@ -65,7 +65,7 @@
   </text>
 
   <!-- Award / Highlight line -->
-  <text x="56" y="219" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="14" font-weight="600" fill="#6EE7B7">
-    🏆 Energy SimTech'26 Winner   ·   🏅 IEEE KPR National Finalist   ·   🚀 Smart Innovation 2026 Finalist
+  <text x="56" y="219" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6EE7B7">
+    🏆 GREENOVATE '26 (1st)  ·  🏆 GreenGenX '26 (1st, 60+ teams)  ·  🥈 Energy SimTech '26 (2nd)  ·  🏅 IEEE KPR Finalist
   </text>
 </svg>
