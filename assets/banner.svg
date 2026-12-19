@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Dhanuj Elamparithi — Edge AI, TinyML & Embedded Systems">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1B34"/>
+      <stop offset="100%" stop-color="#082F3E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow2)"/>
+  <rect x="2" y="2" width="1196" height="256" rx="16" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Subtle circuit trace motif on right -->
+  <g stroke="#22D3EE" stroke-opacity="0.30" stroke-width="1.8" fill="none">
+    <path d="M 880 70 H 950 L 975 95 H 1055"/>
+    <path d="M 910 130 H 995 L 1020 105 H 1120"/>
+    <path d="M 865 185 H 965 L 990 160 H 1095"/>
+    <path d="M 1055 95 V 195"/>
+  </g>
+  <g fill="#34D399" fill-opacity="0.65">
+    <circle cx="880" cy="70" r="4"/>
+    <circle cx="1055" cy="95" r="4.5"/>
+    <circle cx="1120" cy="105" r="4"/>
+    <circle cx="1095" cy="160" r="4"/>
+    <circle cx="1055" cy="195" r="4"/>
+    <circle cx="910" cy="130" r="3.5"/>
+    <circle cx="865" cy="185" r="3.5"/>
+  </g>
+  <rect x="1032" y="126" width="46" height="46" rx="8" fill="#0B1B34" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="1044" y="138" width="22" height="22" rx="4" fill="url(#accent)" fill-opacity="0.85"/>
+
+  <!-- Top eyebrow pill -->
+  <rect x="56" y="42" width="320" height="28" rx="14" fill="#0F2942" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="75" cy="56" r="4.5" fill="#34D399"/>
+  <text x="90" y="61" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#BAE6FD">ECE (ACT) · CHENNAI INSTITUTE OF TECH</text>
+
+  <!-- Main Name -->
+  <text x="56" y="130" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Dhanuj Elamparithi</text>
+
+  <!-- Gradient underline -->
+  <rect x="56" y="148" width="520" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtitle -->
+  <text x="56" y="186" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="21" font-weight="500" fill="#CBD5E1">
+    Edge AI  ·  TinyML  ·  Embedded Robotics  ·  Wi-Fi Sensing  ·  Vision AI
+  </text>
+
+  <!-- Award / Highlight line -->
+  <text x="56" y="219" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="14" font-weight="600" fill="#6EE7B7">
+    🏆 Energy SimTech'26 Winner   ·   🏅 IEEE KPR National Finalist   ·   🚀 Smart Innovation 2026 Finalist
+  </text>
+</svg>

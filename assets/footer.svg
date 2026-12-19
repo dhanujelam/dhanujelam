@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1B34"/>
+      <stop offset="50%" stop-color="#0E3342"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,24 C280,68 480,0 760,30 C960,52 1080,14 1200,26 L1200,72 L0,72 Z" fill="url(#fbg)"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" letter-spacing="0.8">
+    BUILT WITH HARDWARE, SIGNAL PROCESSING &amp; EDGE INTELLIGENCE  ·  @DHANUJELAM
+  </text>
+</svg>
