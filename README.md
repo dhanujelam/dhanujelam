@@ -29,7 +29,7 @@ I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communica
 - 🏆 **2× First-Prize Hackathon Winner:** **GREENOVATE 2026** (StartupTN State Level) & **GreenGenX 2026** (SIMATS × Nokia × IET, 60+ teams)
 - 🥈 **Runner-Up & National Finalist:** **Energy SimTech'26** (2nd Place) · **IEEE KPR National** (Finalist) · **Smart Innovation 2026** (Finalist)
 - 🎓 **Education:** B.E. ECE (ACT), Chennai Institute of Technology, Chennai (`2025–2029`) · **CGPA 8.78**
-- ⚡ **Motto:** *Sense locally. Decide in real time. Ship working hardware.*
+- ⚡ **Core Strength:** Hands-on **embedded soldering, hardware prototyping & sensor interfacing** — *sense locally, decide in real time, ship working hardware.*
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -52,9 +52,31 @@ I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communica
 | ![2nd](https://img.shields.io/badge/2ND_PLACE-Energy_SimTech'26-38BDF8?style=flat-square&logo=medal&logoColor=white) | **Energy SimTech'26 — 2nd Place (Runner-Up)** | **Team SUTRUCHOOZHAL** at Easwari Engineering College — **WiFi-Sense** ([`wifi-csi-classroom`](https://github.com/dhanujelam/wifi-csi-classroom)), camera-free ESP32 2.4 GHz Wi-Fi CSI occupancy & 3D Wi-Fi radar controller cutting energy use **~60%**. |
 | ![Finalist](https://img.shields.io/badge/FINALIST-IEEE_KPR_National-06B6D4?style=flat-square&logo=ieee&logoColor=white) | **IEEE KPR National Level — Finalist** | Engineered a dual-mode mmWave life-detection search & rescue rover ([`rubble-recon-rescue-rover`](https://github.com/dhanujelam/rubble-recon-rescue-rover)). |
 | ![Finalist](https://img.shields.io/badge/FINALIST-Smart_Innovation_2026-8B5CF6?style=flat-square&logo=sparkles&logoColor=white) | **Smart Innovation 2026 — Finalist** | Selected for advanced evaluation rounds for an embedded hardware & AI solution. |
-| ![Hackathon](https://img.shields.io/badge/HACKATHON-Y--Hack'26-14B8A6?style=flat-square&logo=robotics&logoColor=white) | **Y-Hack'26 — Team Forgex** | Built **Rubble-Recon** multi-node ESP32-S3 + ST7735 HUD + ESP32-CAM YOLOv8 rescue rover. |
-| ![Expo](https://img.shields.io/badge/SHOWCASE-CITBIF_%2F_INNO_VEST-F97316?style=flat-square) | **CITBIF / INNO VEST · Idea Refinery Cohort 3 · IMTEX 2025** | Live hardware demo under WG Tech Pvt Ltd; completed 4-day CITIL Cohort 3 Bootcamp; attended IMTEX 2025 Bangalore (Industry 4.0 & robotics). |
+| ![Hackathon](https://img.shields.io/badge/HACKATHON-Y--Hack'26-14B8A6?style=flat-square&logo=robotics&logoColor=white) | **YHACK '26 — National 24-Hr Hackathon** | **IEEE RAS & IEEE KPRIET Student Branch** (`Sep 10–11, 2026`) · Built **Rubble-Recon** multi-node ESP32-S3 + ST7735 HUD + ESP32-CAM YOLOv8 rescue rover (Team Forgex). |
+| ![Workshop](https://img.shields.io/badge/WORKSHOP-IoT--Robotics--ROS-0EA5E9?style=flat-square&logo=ros&logoColor=white) | **IoT-Robotics-ROS Workshop (Vol. 28)** | **Techobytes Technologies × eDC IIT Delhi** (`Jul 11–12, 2026`, venue: IITMRP Chennai) · Credential ID: `TB-TWS'26-VOL-28-ROS-023`. |
+| ![Bootcamp](https://img.shields.io/badge/BOOTCAMP-Idea_Refinery_2026-F97316?style=flat-square) | **Idea Refinery Bootcamp (Cohort 3)** | **CITBIF & CITIL, Chennai Institute of Technology** (`Feb 17–20, 2026`) · Hardware showcase at **CITBIF / INNO VEST** & attended **IMTEX 2025** (Bangalore). |
 | ![Cert](https://img.shields.io/badge/CERTIFIED-NPTEL_Industry_4.0-2563EB?style=flat-square&logo=coursera&logoColor=white) | **Introduction to Industry 4.0** | NPTEL Certification. |
+
+### 📜 Verified Certificates Gallery
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="certificates/iot-robotics-ros-techobytes-2026.jpg" width="100%" alt="Techobytes x eDC IIT Delhi IoT-Robotics-ROS Certificate" /><br />
+        <sub><b>IoT-Robotics-ROS</b> · Techobytes × eDC IIT Delhi (Jul 2026)</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="certificates/yhack-26-ieee-kpriet-2026.jpg" width="100%" alt="YHACK 26 IEEE KPRIET Certificate" /><br />
+        <sub><b>YHACK '26 (24-Hr Hackathon)</b> · IEEE KPRIET (Sep 2026)</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="certificates/idea-refinery-bootcamp-2026.jpg" width="100%" alt="CITBIF CITIL Idea Refinery Bootcamp Certificate" /><br />
+        <sub><b>Idea Refinery Bootcamp</b> · CITBIF / CITIL (Feb 2026)</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -116,7 +138,8 @@ I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communica
 ![Linux](https://img.shields.io/badge/Ubuntu_%2F_Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![3D Printing](https://img.shields.io/badge/3D_Printing_%26_Soldering-475569?style=for-the-badge)
+![Soldering](https://img.shields.io/badge/Embedded_Soldering_%26_Sensors-F59E0B?style=for-the-badge)
+![3D Printing](https://img.shields.io/badge/Prototyping_%26_3D_Printing-475569?style=for-the-badge)
 ![Lab](https://img.shields.io/badge/CRO%2FDSO_%7C_Logic_Analyzer_%7C_DMM-334155?style=for-the-badge)
 
 <img src="assets/divider.svg" width="100%" alt="" />
