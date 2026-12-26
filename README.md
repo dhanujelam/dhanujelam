@@ -26,10 +26,40 @@
 
 I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communication Technology)** undergraduate at **Chennai Institute of Technology** (Batch `2025–2029`, **CGPA 8.78**). I build real-world **Edge AI**, **TinyML**, **autonomous robotics**, **Wi-Fi CSI sensing**, **ROS2 digital twins**, and **privacy-preserving computer vision** systems — pushing intelligence directly onto microcontrollers, Raspberry Pi, and edge accelerators.
 
+- 🔭 **Latest Build:** **[Wi-Fi CSI Perimeter Radar](https://github.com/dhanujelam/wifi-csi-perimeter-radar)** — camera-free, 100% offline ESP32 tripwire (2 sensor nodes + handheld ST7735 remote, 52 OFDM tones, live dark-room test videos & full [build report](https://github.com/dhanujelam/wifi-csi-perimeter-radar/blob/main/docs/REPORT.md))
 - 🏆 **2× First-Prize Hackathon Winner:** **GREENOVATE 2026** (StartupTN State Level) & **GreenGenX 2026** (SIMATS × Nokia × IET, 60+ teams)
 - 🥈 **Runner-Up & National Finalist:** **Energy SimTech'26** (2nd Place) · **IEEE KPR National** (Finalist) · **Smart Innovation 2026** (Finalist)
 - 🎓 **Education:** B.E. ECE (ACT), Chennai Institute of Technology, Chennai (`2025–2029`) · **CGPA 8.78**
 - ⚡ **Core Strength:** Hands-on **embedded soldering, hardware prototyping & sensor interfacing** — *sense locally, decide in real time, ship working hardware.*
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🛰️ Latest Spotlight — Wi-Fi CSI Perimeter Radar
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="52%">
+        <a href="https://github.com/dhanujelam/wifi-csi-perimeter-radar">
+          <img src="https://raw.githubusercontent.com/dhanujelam/wifi-csi-perimeter-radar/main/media/photos/hero.jpg" width="100%" alt="Wi-Fi CSI Perimeter Radar — remote showing HUMAN DETECTED with two sensor nodes" />
+        </a>
+        <br /><sub><b>Hardware Build</b> — Handheld ST7735 remote &amp; 2 ESP32 sensor nodes</sub>
+      </td>
+      <td align="center" width="48%">
+        <a href="https://github.com/dhanujelam/wifi-csi-perimeter-radar">
+          <img src="https://raw.githubusercontent.com/dhanujelam/wifi-csi-perimeter-radar/main/media/video/live-test-dark.gif" width="100%" alt="Live movement detection test with room lights off" />
+        </a>
+        <br /><sub><b>Live Test (Lights Off)</b> — Auto-triggers &amp; clears offline</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+An invisible, **camera-free, wearable-free, 100% offline** movement-detection tripwire built with low-cost **ESP32** boards. Two battery-powered sensor nodes transmit `21–25` Wi-Fi frames/sec while a handheld remote (`ESP32 DevKit`, `1.8" ST7735 TFT`, `HW-478 RGB LED`, `2× 18650` cells) tracks **52 OFDM subcarriers** per frame — learning the still-room baseline and raising `HUMAN DETECTED` alerts even in complete darkness.
+
+- **Code & Hardware:** [`wifi-csi-perimeter-radar`](https://github.com/dhanujelam/wifi-csi-perimeter-radar) (`RX_firmware/`, `TX_firmware/`, optional USB `laptop_alert/`, wiring & recorded-response diagrams)
+- **Full Build Report:** [`docs/REPORT.md`](https://github.com/dhanujelam/wifi-csi-perimeter-radar/blob/main/docs/REPORT.md) *(components, wiring, signal processing, results & honest prototype limits)*
+- **Demo Videos:** [Full Project Film](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/project-film.mp4) · [Test in the Dark](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-dark.mp4) · [Test with Lights On](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-light.mp4) · [How It Works](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/how-it-works.mp4)
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -86,7 +116,7 @@ I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communica
 |---|---|---|---|
 | **🔥 FIRESENSE — Industrial Fire & Smoke AI** | WG Tech Solutions internship · Two-stage YOLOv11 (`74.5% P`, `71.7% mAP@50`) + HSV verification, RTSP/webcam monitors, sensor fusion & Axelera M.2 blueprint | `YOLOv11` `MobileNet-V2` `RPi` `Axelera` | [`industrial-fire-smoke-detection`](https://github.com/dhanujelam/industrial-fire-smoke-detection) |
 | **📡 WiFi-Sense — Classroom CSI Energy Saver** | **Energy SimTech'26 — 2nd Place** · Camera-free ESP32 2.4 GHz Wi-Fi CSI occupancy & 3D Wi-Fi topography radar cutting energy waste ~60% | `ESP32` `Wi-Fi CSI` `DSP` `TFT UI` | [`wifi-csi-classroom`](https://github.com/dhanujelam/wifi-csi-classroom) |
-| **🛰️ Wi-Fi CSI Perimeter Radar** | Device-free perimeter intrusion detection using ESP32 CSI with live laptop alerting & presentation deck | `ESP32` `Wi-Fi CSI` `Python` | [`wifi-csi-agri`](https://github.com/dhanujelam/wifi-csi-agri) |
+| **🛰️ Wi-Fi CSI Perimeter Radar** | **Flagship Offline Hardware Build** · Camera-free ESP32 tripwire (2 TX nodes + ST7735 handheld remote, 52 OFDM tones, live dark-room videos & full build report) | `ESP32` `Wi-Fi CSI` `DSP` `ST7735` | [`wifi-csi-perimeter-radar`](https://github.com/dhanujelam/wifi-csi-perimeter-radar) |
 | **🚑 Rubble-Recon — Search & Rescue Rover** | **IEEE KPR Finalist & Y-Hack'26** · Dual-mode ESP32-S3 rover, ST7735 HUD remote, ESP-NOW telemetry, ESP32-CAM + YOLOv8 & mmWave/IR thermal docs | `ESP32-S3` `ESP-NOW` `YOLOv8` `mmWave` | [`rubble-recon-rescue-rover`](https://github.com/dhanujelam/rubble-recon-rescue-rover) |
 | **🚗 Smart Vehicle Accident Detection** | 3 iterations: v1 MPU6050+NEO-6M GPS, v2 30-pin ADXL345+OLED+Telegram, v3 **ST7735 LovyanGFX + Slint-style UI + FreeRTOS Telegram** | `ESP32` `LovyanGFX` `ADXL345` `SIM800L` | [`smart-vehicle-accident-detection`](https://github.com/dhanujelam/smart-vehicle-accident-detection) |
 | **⚙️ TinyML Predictive Maintenance** | Dual-node ESP32 + ESP32-S3 ESP-NOW prototype w/ local web UI + MPU6050 Table 3.3 sketch & TFLite Micro training/export pipeline | `ESP32` `ESP-NOW` `MPU6050` `TFLM` | [`tinyml-predictive-maintenance`](https://github.com/dhanujelam/tinyml-predictive-maintenance) |
@@ -97,6 +127,7 @@ I'm **Dhanuj Elamparithi**, an **Electronics & Communication (Advanced Communica
 
 | Repository | Description |
 |---|---|
+| [`wifi-csi-agri`](https://github.com/dhanujelam/wifi-csi-agri) | Earlier ESP32 Wi-Fi CSI perimeter intrusion radar repo with laptop alerting & presentation deck |
 | [`agriautomate-smart-irrigation-box`](https://github.com/dhanujelam/agriautomate-smart-irrigation-box) | 10-sensor ESP32 smart farming box: soil moisture, DHT11, MQ air purity, HC-SR04 tank level, IR, RC522 RFID, relay pump, OLED & buzzer |
 | [`ros2-jazzy-hardware-digital-twins`](https://github.com/dhanujelam/ros2-jazzy-hardware-digital-twins) | ROS2 Jazzy HIL Servo Digital Twin (Tk GUI + RViz + Arduino Uno) & HC-SR04 ultrasonic topic publisher |
 | [`smart-agri-fire-irrigation-node`](https://github.com/dhanujelam/smart-agri-fire-irrigation-node) | ESP32 soil-moisture relay pump, MQ-2 smoke + DHT11 fire confirmation, voltage guard & web dashboard |
